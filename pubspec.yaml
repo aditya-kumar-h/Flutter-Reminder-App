@@ -1,0 +1,16 @@
+name: reminder_app
+description: A simple daily reminder app using dropdowns and notifications.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_local_notifications: ^19.4.0
+  timezone: ^0.10.1
+
+flutter:
+  uses-material-design: true
